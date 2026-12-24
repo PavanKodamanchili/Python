@@ -44,3 +44,5 @@ print(a ==10)
 
 # Identifiers ---. Names gives to variables,funtions,modules......
 #they also follow the rules of variables
+b= "rocky"
+print(b)
